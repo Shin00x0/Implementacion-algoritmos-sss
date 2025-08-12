@@ -1,0 +1,2 @@
+El pbjetivo es resolver en 3 meses:
+* 180 problemas en 3 meses de solucion de codigo
